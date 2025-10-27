@@ -1,21 +1,21 @@
 {
-  "extends": [
-    "stylelint-config-standard-scss",
-    "stylelint-config-recess-order"
-  ],
-  "plugins": ["stylelint-order"],
-  "rules": {
-    "order/properties-order": [
-      "position",
-      "top",
-      "display",
-      "width",
-      "margin",
-      "padding",
-      "color",
-      "background",
-      "font-size"
+    "extends": [
+        "stylelint-config-standard-scss",
+        "stylelint-config-recess-order"
     ],
-    "selector-class-pattern": "^[a-z]([-]?[a-z0-9]+)*(__[a-z0-9]+([-]?[a-z0-9]+)*)?(--[a-z0-9]+([-]?[a-z0-9]+)*)?$"
-  }
+    "plugins": ["stylelint-order"],
+    "rules": {
+        "order/properties-order": [
+            "position",
+            "top",
+            "display",
+            "width",
+            "margin",
+            "padding",
+            "color",
+            "background",
+            "font-size"
+        ],
+        "selector-class-pattern": "^[a-z]([-]?[a-z0-9]+)*(__[a-z0-9]+([-]?[a-z0-9]+)*)?(--[a-z0-9]+([-]?[a-z0-9]+)*)?$"
+    }
 }

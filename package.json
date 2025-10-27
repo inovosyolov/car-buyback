@@ -1,27 +1,36 @@
 {
-  "name": "car-buyback",
-  "private": true,
-  "version": "0.0.0",
-  "type": "module",
-  "scripts": {
-    "dev": "vite",
-    "build": "vite build",
-    "preview": "vite preview",
-    "stylelint": "stylelint \"**/*.scss\"",
-    "stylelint:fix": "stylelint \"**/*.scss\" --fix"
-  },
-  "dependencies": {
-    "vue": "^3.5.22"
-  },
-  "devDependencies": {
-    "@vitejs/plugin-vue": "^6.0.1",
-    "sass": "^1.93.2",
-    "stylelint": "^16.23.0",
-    "stylelint-config-recess-order": "^7.1.0",
-    "stylelint-config-standard": "^39.0.0",
-    "stylelint-config-standard-scss": "^15.0.1",
-    "stylelint-order": "^7.0.0",
-    "stylelint-scss": "^6.12.1",
-    "vite": "^7.1.7"
-  }
+    "name": "car-buyback",
+    "private": true,
+    "version": "0.0.0",
+    "type": "module",
+    "scripts": {
+        "dev": "vite",
+        "build": "vite build",
+        "preview": "vite preview",
+        "eslint": "eslint .",
+        "eslint:fix": "eslint . --fix",
+        "stylelint": "stylelint \"**/*.scss\"",
+        "stylelint:fix": "stylelint \"**/*.scss\" --fix",
+        "format": "prettier --write .",
+        "format:check": "prettier --check ."
+    },
+    "dependencies": {
+        "vue": "^3.5.22"
+    },
+    "devDependencies": {
+        "@vitejs/plugin-vue": "^6.0.1",
+        "eslint": "^9.31.0",
+        "eslint-plugin-vue": "~10.3.0",
+        "globals": "^16.3.0",
+        "prettier": "3.6.2",
+        "sass": "^1.93.2",
+        "stylelint": "^16.23.0",
+        "stylelint-config-recess-order": "^7.1.0",
+        "stylelint-config-standard": "^39.0.0",
+        "stylelint-config-standard-scss": "^15.0.1",
+        "stylelint-order": "^7.0.0",
+        "stylelint-scss": "^6.12.1",
+        "vite": "^7.1.7",
+        "vite-plugin-vue-devtools": "^8.0.0"
+    }
 }
